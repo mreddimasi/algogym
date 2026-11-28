@@ -1,0 +1,10 @@
+{
+  "name": "algo-journey-codex",
+  "version": "1.0.0",
+  "description": "Learning algorithms in JavaScript with Codex as a Socratic tutor.",
+  "type": "module",
+  "scripts": {
+    "lesson:01": "node lessons/01-js-basics/playground.js",
+    "lesson:02": "node lessons/02-tracing-and-swaps/playground.js"
+  }
+}
